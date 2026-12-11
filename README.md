@@ -2,7 +2,7 @@
 
 Interactive e-commerce business intelligence dashboard built with Python, SQL, DuckDB and Streamlit — analyzing revenue, customer retention and delivery operations for ~96,500 real orders from the Olist Brazilian marketplace.
 
-**Live demo:** (https://pomciusretail.streamlit.app)
+**Live demo:** [pomciusretail.streamlit.app](https://pomciusretail.streamlit.app)
 
 **Stack:** Python · pandas · SQL (DuckDB) · Streamlit · Plotly · pytest
 
@@ -236,3 +236,7 @@ Repository: this repo · Branch: `main` · Main file path: `app.py` · Dependenc
 ## Future Improvements
 
 - Explore seller-level delivery performance (mentioned in Recommendations) as a deeper operational drill-down.
+
+## License
+
+The code in this repository is released under the [MIT License](LICENSE). The Olist dataset is not covered by this license and remains under its own [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) terms.
